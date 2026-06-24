@@ -1,0 +1,277 @@
+{
+  "user_profile": {
+    "name": "小亮",
+    "preferences": [],
+    "topics": []
+  },
+  "emotion_history": [
+    {
+      "timestamp": "2026-06-24 22:06",
+      "emotion": "neutral",
+      "trigger": "好饿"
+    },
+    {
+      "timestamp": "2026-06-24 22:06",
+      "emotion": "neutral",
+      "trigger": "我最近没事呀"
+    },
+    {
+      "timestamp": "2026-06-24 22:07",
+      "emotion": "neutral",
+      "trigger": "我最近没事呀"
+    },
+    {
+      "timestamp": "2026-06-24 22:07",
+      "emotion": "neutral",
+      "trigger": "你是人机嘛"
+    },
+    {
+      "timestamp": "2026-06-24 22:08",
+      "emotion": "neutral",
+      "trigger": "你不是开启机器人：主动陪伴：已开启 🟢了吗"
+    },
+    {
+      "timestamp": "2026-06-24 22:08",
+      "emotion": "neutral",
+      "trigger": "cnm"
+    },
+    {
+      "timestamp": "2026-06-24 22:09",
+      "emotion": "neutral",
+      "trigger": "我好难受"
+    },
+    {
+      "timestamp": "2026-06-24 22:09",
+      "emotion": "neutral",
+      "trigger": "我好emo"
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "怎么样才算负面情绪呢"
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "那为什么你：!trend"
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "机器人："
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "📊 情绪趋势分析（最近 5 条）："
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "- 主导情绪：平静"
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "- 负面比例：0%"
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "- 趋势方向：➡️ 稳定"
+    },
+    {
+      "timestamp": "2026-06-24 22:10",
+      "emotion": "neutral",
+      "trigger": "- 连续负面：0 轮"
+    },
+    {
+      "timestamp": "2026-06-24 22:11",
+      "emotion": "neutral",
+      "trigger": "- 最近情绪：neutral → neutral → neu"
+    },
+    {
+      "timestamp": "2026-06-24 22:16",
+      "emotion": "neutral",
+      "trigger": "你：!trend"
+    },
+    {
+      "timestamp": "2026-06-24 22:17",
+      "emotion": "neutral",
+      "trigger": "机器人："
+    },
+    {
+      "timestamp": "2026-06-24 22:17",
+      "emotion": "sad",
+      "trigger": "我好难受"
+    },
+    {
+      "timestamp": "2026-06-24 22:17",
+      "emotion": "sad",
+      "trigger": "我好难受"
+    },
+    {
+      "timestamp": "2026-06-24 22:18",
+      "emotion": "sad",
+      "trigger": "我好难受"
+    },
+    {
+      "timestamp": "2026-06-24 22:18",
+      "emotion": "sad",
+      "trigger": "我好emo"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你是谁"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "happy",
+      "trigger": "好开心"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "happy",
+      "trigger": "好开心啊"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "我叫小亮"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你是谁"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "happy",
+      "trigger": "好开心"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "happy",
+      "trigger": "好开心啊"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "我叫小亮"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "你是谁"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "happy",
+      "trigger": "好开心"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "happy",
+      "trigger": "好开心啊"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "我叫小亮"
+    }
+  ],
+  "important_events": [
+    {
+      "timestamp": "2026-06-24 21:16",
+      "event": "在准备面试"
+    },
+    {
+      "timestamp": "2026-06-24 21:17",
+      "event": "在准备面试"
+    },
+    {
+      "timestamp": "2026-06-24 22:06",
+      "event": "没事呀"
+    },
+    {
+      "timestamp": "2026-06-24 22:07",
+      "event": "没事呀"
+    }
+  ]
+}

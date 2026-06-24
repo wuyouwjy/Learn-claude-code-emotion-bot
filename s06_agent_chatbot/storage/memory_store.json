@@ -1,0 +1,130 @@
+{
+  "user_profile": {
+    "name": "小明",
+    "preferences": [],
+    "topics": []
+  },
+  "emotion_history": [
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "我叫小明"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你是谁"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "搜索Python"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "我叫测试员"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你记得我吗"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "happy",
+      "trigger": "你好，今天天气不错"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "happy",
+      "trigger": "好开心啊"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "我叫小明"
+    },
+    {
+      "timestamp": "2026-06-24 22:30",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "我叫小明"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你是谁"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "搜索Python"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "我叫测试员"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你记得我吗"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "happy",
+      "trigger": "你好，今天天气不错"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "happy",
+      "trigger": "好开心啊"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "我叫小明"
+    },
+    {
+      "timestamp": "2026-06-24 22:31",
+      "emotion": "neutral",
+      "trigger": "128*37"
+    }
+  ],
+  "important_events": []
+}
