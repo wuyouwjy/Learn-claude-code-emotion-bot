@@ -13,6 +13,8 @@ s05 → memory system       （长期记忆）
 s06 → agent system        （工具调用）
 s07 → proactive agent     （主动陪伴）
 s08 → multimodal agent    （多模态情感）⭐
+s09 → planner agent       （自主规划）⭐⭐
+s10 → digital human       （数字人平台）⭐⭐⭐
 ```
 
 ## 当前进度
@@ -24,7 +26,17 @@ s08 → multimodal agent    （多模态情感）⭐
   - 图像情绪检测（5 种视觉情感）
   - MultimodalManager 统一调度
   - 预留 Whisper/Edge-TTS/DeepFace 扩展接口
-- [ ] s09 — 自主规划 | s10 — 数字人 | s11 — 具身智能
+- [x] **s09 — 自主规划** ✅
+  - Planner 任务拆解 + 计划生成
+  - TaskManager 任务状态管理
+  - WorkflowEngine 工作流执行
+  - Plan Revision 动态计划修订
+- [x] **s10 — 数字人平台** ✅
+  - FastAPI + React 前后端分离
+  - 8 个可视化页面（Dashboard/聊天/记忆/情绪/规划/工具/监控/设置）
+  - ECharts 数据图表 + Ant Design 深色科技蓝主题
+  - 支持文本对话、任务规划、情绪分析、记忆管理
+- [ ] s11 — 具身智能 | s12 — 多智能体
 
 ## 快速开始
 
@@ -39,9 +51,14 @@ python s05_memory_chatbot/app/main.py        # 记忆
 python s06_agent_chatbot/app/main.py         # Agent
 python s07_proactive_chatbot/app/main.py     # 主动陪伴
 python s08_multimodal_emotional_agent/app/main.py  # 多模态
+python s09_planner_agent/app/main.py               # 自主规划
+
+# Web 平台（s10）
+cd s10_digital_human_platform/backend && uvicorn app:app --reload --port 8000
+cd s10_digital_human_platform/frontend && npm install && npm run dev
 
 # 全部测试
-pytest s01*/tests ... s08*/tests -q
+pytest s01*/tests ... s09*/tests -q
 ```
 
 ## 环境

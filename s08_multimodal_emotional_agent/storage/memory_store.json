@@ -6,66 +6,6 @@
   },
   "emotion_history": [
     {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "sad",
-      "trigger": "[语音识别] 我很难过，考试没考好..."
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "happy",
-      "trigger": "[用户分享了一张图片: happy_face.jpg]"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "neutral",
-      "trigger": "hello"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "happy",
-      "trigger": "[语音识别] 今天好开心啊，升职了！"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "sad",
-      "trigger": "[用户分享了一张图片: sad_face.jpg]"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "neutral",
-      "trigger": "你好"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "happy",
-      "trigger": "[语音识别] 今天好开心啊，升职了！"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "sad",
-      "trigger": "[用户分享了一张图片: sad_face.jpg]"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "neutral",
-      "trigger": "你好"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "neutral",
-      "trigger": "hello"
-    },
-    {
-      "timestamp": "2026-06-24 22:30",
-      "emotion": "neutral",
-      "trigger": "我叫小明"
-    },
-    {
-      "timestamp": "2026-06-24 22:31",
-      "emotion": "neutral",
-      "trigger": "你好"
-    },
-    {
       "timestamp": "2026-06-24 22:31",
       "emotion": "sad",
       "trigger": "[语音识别] 我很难过，考试没考好..."
@@ -252,6 +192,66 @@
     },
     {
       "timestamp": "2026-06-24 22:36",
+      "emotion": "neutral",
+      "trigger": "我叫小明"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "sad",
+      "trigger": "[语音识别] 我很难过，考试没考好..."
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "happy",
+      "trigger": "[用户分享了一张图片: happy_face.jpg]"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "neutral",
+      "trigger": "hello"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "happy",
+      "trigger": "[语音识别] 今天好开心啊，升职了！"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "sad",
+      "trigger": "[用户分享了一张图片: sad_face.jpg]"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "happy",
+      "trigger": "[语音识别] 今天好开心啊，升职了！"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "sad",
+      "trigger": "[用户分享了一张图片: sad_face.jpg]"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "neutral",
+      "trigger": "你好"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
+      "emotion": "neutral",
+      "trigger": "hello"
+    },
+    {
+      "timestamp": "2026-06-25 12:59",
       "emotion": "neutral",
       "trigger": "我叫小明"
     }

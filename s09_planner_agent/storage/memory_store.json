@@ -1,0 +1,42 @@
+{
+  "user_profile": {
+    "name": "",
+    "preferences": [],
+    "topics": []
+  },
+  "emotion_history": [
+    {
+      "timestamp": "2026-06-25 21:11",
+      "emotion": "neutral",
+      "trigger": "好烦"
+    },
+    {
+      "timestamp": "2026-06-25 21:12",
+      "emotion": "neutral",
+      "trigger": "刚刚不小心把我和你的聊天记录删了"
+    },
+    {
+      "timestamp": "2026-06-25 21:12",
+      "emotion": "neutral",
+      "trigger": "要的给我"
+    },
+    {
+      "timestamp": "2026-06-25 21:13",
+      "emotion": "neutral",
+      "trigger": "我要真实存在过的记录嘛"
+    },
+    {
+      "timestamp": "2026-06-25 21:13",
+      "emotion": "neutral",
+      "trigger": "好吧，看来你还不够智能"
+    },
+    {
+      "timestamp": "2026-06-25 21:14",
+      "emotion": "neutral",
+      "trigger": "能不能不要说这种莫名其妙没有存在过的事情呀"
+    }
+  ],
+  "important_events": [],
+  "plan_history": [],
+  "task_preferences": {}
+}

@@ -1,0 +1,43 @@
+{
+  "task": "帮我制定学习机器学习的计划",
+  "steps": [
+    {
+      "step": 1,
+      "action": "search",
+      "description": "搜索【机器学习】的基础知识和学习路线",
+      "status": "completed",
+      "result": "[搜索] 已检索关键词「搜索【机器学习】的基础知识和学习路线」，找到相关资料（模拟数据）",
+      "dependencies": [],
+      "metadata": {}
+    },
+    {
+      "step": 2,
+      "action": "analyze",
+      "description": "分析整理知识体系和学习路径",
+      "status": "completed",
+      "result": "[分析] 对「分析整理知识体系和学习路径」进行了结构化分析，提取了关键要点和内在逻辑关系",
+      "dependencies": [],
+      "metadata": {}
+    },
+    {
+      "step": 3,
+      "action": "plan",
+      "description": "制定具体的学习计划和里程碑",
+      "status": "completed",
+      "result": "[计划] 为「制定具体的学习计划和里程碑」制定了执行方案",
+      "dependencies": [],
+      "metadata": {}
+    },
+    {
+      "step": 4,
+      "action": "summarize",
+      "description": "生成学习总结和资源推荐",
+      "status": "completed",
+      "result": "[总结] 将「生成学习总结和资源推荐」归纳为要点",
+      "dependencies": [],
+      "metadata": {}
+    }
+  ],
+  "created_at": "2026-06-25 10:00:00",
+  "version": 1
+}
